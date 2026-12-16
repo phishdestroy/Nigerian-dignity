@@ -32,34 +32,34 @@ The examined hosting sample contains **criminal content** — phishing, fraud, s
 The key enablers are **three ICANN-accredited registrars**:
 - **@namesilo**
 - **@webnic_cc**
-- **NiceNic**
+- **NiceNIC**
 
 These stand out because **virtually no other major ICANN registrar operates this way**.
 
-**Not everyone can file such a report on behalf of a government agency** — but this FTC complaint proves it’s possible:  
+**Not everyone can file such a report on behalf of a government agency** — but this FTC complaint proves it’s possible.  
 It also shows that **most other abuse reports were simply ignored**.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=1DF707&width=435&lines=For+2025+at+least+30k%2B+abuse+reports.)](https://git.io/typing-svg)
+[![In 2025: 30,000+ abuse reports.](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=1DF707&width=435&lines=In+2025%3A+30%2C000%2B+abuse+reports.)](https://git.io/typing-svg)
 <p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1500&color=F70000&background=0D111700&width=900&height=80&center=true&vCenter=true&lines=%241.03T+in+scams+—;how+much+could+be+saved+without+ignoring+abuse%3F)](https://git.io/typing-svg)
+[![$1.03T in scams — how much could be saved without ignoring abuse?](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1500&color=F70000&background=0D111700&width=900&height=80&center=true&vCenter=true&lines=%241.03T+in+scams+—;how+much+could+be+saved+without+ignoring+abuse%3F)](https://git.io/typing-svg)
 
 
 ## 🛡 How this ecosystem works
 Scammers need:
 1. **Hosting** that never takes them down.
-2. **Domain registrar** that ignores abuse.
+2. A **domain registrar** that ignores abuse.
 3. **Time** to operate.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" width="100">
+  <img src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" width="100" alt="">
 </p>
 
-**Betahost247 + Namesilo/Webnic** deliver all three:
+**Betahost247 + NameSilo/WebNIC** deliver all three:
 - ❌ **No effective abuse handling.** Reports are ignored for weeks.
 - ❌ **Even government abuse requests** are ignored without a direct court order.  
   *(Example: https://www.ftc.gov/system/files/ftc_gov/pdf/namesilo-wl-122024.pdf)*
-- ❌ **Selective takedowns.** At most, 1 domain is suspended — never the scammer's whole account.
+- ❌ **Selective takedowns.** At most, one domain is suspended — never the scammer's whole account.
 - ❌ **No KYC.** A $200 deposit and you can run anything:
   - Fake investments
   - Fake insurance
@@ -78,10 +78,10 @@ Other large ICANN registrars (Namecheap, GoDaddy, Hostinger, etc.):
 - ✅ Respond to abuse in minutes
 - ✅ Shut down **all domains** of the scammer
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1500&color=F70000&background=0D111700&width=900&height=80&center=true&vCenter=true&lines=NameSilo+%26+Webnic+—;core+of+global+scam+infrastructure.)](https://git.io/typing-svg)
+[![NameSilo & WebNIC — core of global scam infrastructure.](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1500&color=F70000&background=0D111700&width=900&height=80&center=true&vCenter=true&lines=NameSilo+%26+WebNIC+—;core+of+global+scam+infrastructure.)](https://git.io/typing-svg)
 
 
-**Namesilo / Webnic**:
+**NameSilo / WebNIC**:
 - ❌ Delay takedowns for **weeks**
 - ❌ Keep scammer accounts active indefinitely
 - ❌ Ignore clear ICANN Registrar Accreditation Agreement (RAA) **Section 3.18** obligations:
@@ -108,7 +108,7 @@ Content types include:
 ## 📈 Why it matters
 Shutting down one domain **does nothing** if the scammer can instantly replace it.  
 
-By keeping scammer accounts alive and ignoring abuse — even government requests — **Namesilo and Webnic** form part of the **core infrastructure of the black internet**.
+By keeping scammer accounts alive and ignoring abuse — even government requests — **NameSilo and WebNIC** form part of the **core infrastructure of the black internet**.
 
 These two registrars are effectively the **largest safe havens for global cybercrime**, with the entire criminal economy relying on them for:
 - Stability
@@ -118,7 +118,7 @@ These two registrars are effectively the **largest safe havens for global cyberc
 <p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
 
 ## 🔍 What should happen
-- **ICANN Compliance** should immediately investigate **Namesilo** and **Webnic** for RAA 3.18 violations.
+- **ICANN Compliance** should immediately investigate **NameSilo** and **WebNIC** for RAA 3.18 violations.
 - Enforcement should require:
   - Full KYC for all new registrations
   - Suspension of entire scammer accounts upon confirmed abuse
@@ -128,7 +128,7 @@ These two registrars are effectively the **largest safe havens for global cyberc
 <p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
 
 ## 💬 Conclusion
-**Betahost247, Namesilo, and Webnic** are not simply negligent — they are **active enablers of global scam infrastructure**.  
+**Betahost247, NameSilo, and WebNIC** are not simply negligent — they are **active enablers of global scam infrastructure**.  
 
 The **black internet**, the majority of large-scale scam campaigns, and the persistence of global phishing operations **depend** on their continued cooperation with criminals.  
 
@@ -142,4 +142,4 @@ Unless ICANN and regulators address the **root cause** — domain and hosting pr
 - https://www.sitejabber.com/reviews/namesilo.com  
 
 ✍ **Prepared by OSINT researchers**.  
-This dataset is a **small sample** — yet it reveals the systemic abuse and lack of compliance that allows scammers to thrive for weeks instead of minutes.
+This dataset is a **small sample** — yet it reveals the systemic abuse and lack of compliance that allow scammers to thrive for weeks instead of minutes.
